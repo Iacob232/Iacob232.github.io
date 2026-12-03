@@ -15,4 +15,5 @@ permalink: /writings/
   - [Song 29b - “In Control”](/writings/Song_29b)
 - [Song 30 - “I will put you in my landscape”](/writings/Song_30)
 - [Song 36 - “Urban Bucolic”](/writings/Song_36)
+- [Song 37 - “The Passionate Gosherd”](/writings/Song_37)
 - [Song Fragments](/writings/Song_Fragments)

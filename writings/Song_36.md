@@ -10,7 +10,7 @@ that flew around his head as on he strummed<br>
 about the end of times. “Do not delay!<br>
 The world is filled with sickness and decay!<br>
 And nobody will save you from that day<br>
-unless you stop and pray.” The pigeon cooed<br>
+unless you stop and pray.” The pigeon cooed,<br>
 unmoved by the invective. People shrugged,<br>
 covered their ears, or shuffled through the plaza,<br>
 determined to escape the siren song.<br>
