@@ -3,7 +3,7 @@ layout: poem
 title: Song 37
 permalink: /writings/Song_37
 ---
-###“The Passionate Gosherd”
+### “The Passionate Gosherd”
 as all our trades are laid to rest<br>
 &emsp by men, machines, and matrices,<br>
 there are but two jobs we can best:<br>
