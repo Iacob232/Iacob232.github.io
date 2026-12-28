@@ -17,3 +17,4 @@ permalink: /writings/
 - [Song 36 - “Urban Bucolic”](/writings/Song_36)
 - [Song 37 - “The Passionate Gosherd”](/writings/Song_37)
 - [Song Fragments](/writings/Song_Fragments)
+- [Reflections I wrote for a Shakespeare class (Jan-Apr 2025)](/writings/reflections)
